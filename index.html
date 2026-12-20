@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DMart — Daily Savings • Daily Discounts</title>
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23056839'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Arial,sans-serif' font-weight='900' font-size='18' fill='%23ffffff'%3ED%3C/text%3E%3Crect x='4' y='26' width='24' height='3' rx='1.5' fill='%23e31e24'/%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Top Advisory Strip -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <span>Daily Savings • Daily Discounts — Avenue Supermarts Ltd.</span>
+      <div class="top-bar-links">
+        <a href="pages/investor-relations.html">Investor Relations</a>
+        <a href="pages/partner.html#vendor-mela">Vendor Mela</a>
+        <a href="pages/sitemap.html">Sitemap</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="dmart-logo" aria-label="DMart Home">
+        <span class="logo-mark">D</span>
+        <span class="logo-wordmark">
+          <span class="logo-title">DMart</span>
+          <span class="logo-sub">Daily Savings • Daily Discounts</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+        ☰
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
+        <a href="pages/about.html">About Us</a>
+        <a href="pages/categories.html">Categories</a>
+        <a href="pages/social-outreach.html">Social Outreach</a>
+        <a href="pages/partner.html">Partner with Us</a>
+        <a href="pages/careers.html">Careers</a>
+        <a href="pages/feedback.html">Feedback</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Carousel / Banner -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span class="hero-eyebrow">WELCOME TO DMART</span>
+          <h1>Value Retailing for Every Indian Household</h1>
+          <p>
+            A one-stop supermarket chain offering a wide range of basic home and personal products under one roof—focused on Everyday Low Prices (EDLP) and trusted quality.
+          </p>
+          <div class="hero-actions">
+            <a href="pages/categories.html" class="btn-dmart">Explore Categories</a>
+            <a href="pages/partner.html" class="btn-outline">Partner with Us</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-box">
+              <strong>370+</strong>
+              <span>Stores Across India</span>
+            </div>
+            <div class="stat-box">
+              <strong>16+</strong>
+              <span>Product Categories</span>
+            </div>
+            <div class="stat-box">
+              <strong>100%</strong>
+              <span>Value Guarantee</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <img
+            src="https://images.unsplash.com/photo-1578916171728-46686eac8d58?auto=format&fit=crop&w=1000&q=80"
+            alt="DMart supermarket aisles with daily essentials"
+          />
+          <div class="hero-ribbon">
+            <strong>Everyday Low Prices</strong>
+            <span>Fresh groceries, apparel, home care &amp; more</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Links: Suppliers, Landlords, Careers -->
+    <section class="quick-links-section">
+      <div class="container quick-grid">
+        <a href="pages/partner.html#suppliers" class="quick-card">
+          <div class="quick-icon">🤝</div>
+          <div>
+            <h3>New Suppliers</h3>
+            <p>Register as a vendor or schedule a Tuesday Walk-in appointment to showcase your products.</p>
+            <span class="quick-cta">Supplier Portal →</span>
+          </div>
+        </a>
+
+        <a href="pages/partner.html#landlords" class="quick-card">
+          <div class="quick-icon">🏢</div>
+          <div>
+            <h3>Landlords</h3>
+            <p>Have a commercial property or land parcel? Partner with DMart for long-term retail leasing.</p>
+            <span class="quick-cta">Submit Property →</span>
+          </div>
+        </a>
+
+        <a href="pages/careers.html" class="quick-card">
+          <div class="quick-icon">💼</div>
+          <div>
+            <h3>Careers at DMart</h3>
+            <p>Build a rewarding career across store operations, supply chain, merchandising, and corporate.</p>
+            <span class="quick-cta">View Openings →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Store Categories (16 DMart Categories) -->
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">STORE CATEGORIES</span>
+            <h2>Everything You Need Under One Roof</h2>
+            <p>Explore all 16 core merchandise categories available across DMart stores.</p>
+          </div>
+          <div class="cat-controls">
+            <input
+              type="search"
+              id="catSearch"
+              class="cat-search"
+              placeholder="Filter categories..."
+              aria-label="Filter categories"
+            />
+            <a href="pages/categories.html" class="link-all">View Detailed Guide →</a>
+          </div>
+        </div>
+
+        <div class="categories-grid" id="categoriesGrid">
+          <!-- Populated by js/script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Value Philosophy -->
+    <section class="section section-alt">
+      <div class="container split-panel">
+        <div class="split-content">
+          <span class="section-kicker">ABOUT AVENUE SUPERMARTS LTD.</span>
+          <h2>Good Products, Great Value, Every Single Day</h2>
+          <p>
+            Founded by Radhakishan Damani, DMart started its first store in Powai, Mumbai in 2002. Today, Avenue Supermarts Ltd. operates hundreds of stores across Maharashtra, Gujarat, Telangana, Andhra Pradesh, Karnataka, Tamil Nadu, Madhya Pradesh, Rajasthan, NCR, and Punjab.
+          </p>
+          <p>
+            Our philosophy is simple: keep operations lean, pass savings directly to shoppers, and maintain consistent availability of everyday essentials.
+          </p>
+          <a href="pages/about.html" class="btn-dmart">Read Our Story →</a>
+        </div>
+        <div class="pillars-grid">
+          <div class="pillar-card">
+            <h4>DMart Exclusive Brands</h4>
+            <p>Trusted in-house labels including DMart Premia, DMart Minimax, and D Homes.</p>
+          </div>
+          <div class="pillar-card">
+            <h4>Direct Procurement</h4>
+            <p>Strong relationships with farmers, mills, and manufacturers ensure freshness and value.</p>
+          </div>
+          <div class="pillar-card">
+            <h4>Social Outreach</h4>
+            <p>Supporting public school education, nutrition, and community infrastructure initiatives.</p>
+          </div>
+          <div class="pillar-card">
+            <h4>Customer Feedback</h4>
+            <p>Dedicated feedback channels for shoppers, employees, and business partners.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Social Outreach Banner -->
+    <section class="section">
+      <div class="container">
+        <div class="outreach-banner">
+          <div>
+            <span class="section-kicker light">SOCIAL OUTREACH</span>
+            <h2>Building Stronger Communities Together</h2>
+            <p>
+              Our CSR programs focus on foundational education, school infrastructure, and nutritional support in the communities around our stores.
+            </p>
+          </div>
+          <a href="pages/social-outreach.html" class="btn-white">Explore Initiatives →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Official-style Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="dmart-logo footer-logo">
+            <span class="logo-mark">D</span>
+            <span class="logo-wordmark">
+              <span class="logo-title">DMart</span>
+              <span class="logo-sub">Avenue Supermarts Ltd.</span>
+            </span>
+          </div>
+          <p>
+            Anjaneya CHS Ltd., Orchard Avenue, Opp. Hiranandani Foundation School, Powai, Mumbai - 400076.
+          </p>
+        </div>
+
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="pages/about.html">About Us</a></li>
+            <li><a href="pages/categories.html">Categories</a></li>
+            <li><a href="pages/social-outreach.html">Social Outreach</a></li>
+            <li><a href="pages/careers.html">Careers</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Business &amp; Investors</h4>
+          <ul>
+            <li><a href="pages/partner.html#suppliers">New Suppliers</a></li>
+            <li><a href="pages/partner.html#landlords">Landlords</a></li>
+            <li><a href="pages/partner.html#vendor-mela">Vendor Mela</a></li>
+            <li><a href="pages/investor-relations.html">Investor Relations</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Policies &amp; Support</h4>
+          <ul>
+            <li><a href="pages/feedback.html">Feedback</a></li>
+            <li><a href="pages/privacy.html">Privacy Policy</a></li>
+            <li><a href="pages/terms.html">Terms of Use</a></li>
+            <li><a href="pages/sitemap.html">Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-advisory">
+        <strong>Customer Advisory:</strong> Please rely only on official DMart channels (<code>www.dmartindia.com</code> and <code>www.dmart.in</code>) for company updates, vendor onboarding, and online shopping. DMart never charges fees for job offers or franchise approvals.
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Avenue Supermarts Ltd. (DMart). All Rights Reserved.</span>
+        <span>CIN: L51900MH2000PLC126473</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
